@@ -58,6 +58,20 @@
       "launch": "NovaScreen.exe"
     },
     {
+      "id": "novapc",
+      "name": "NovaPC",
+      "tagline": "Surveillez, nettoyez et allégez votre PC.",
+      "description": "Processeur, carte graphique, mémoire, disques et réseau en temps réel, programmes ouverts regroupés par application, nettoyage des fichiers inutiles (à la demande ou programmé), espace disque dossier par dossier et programmes lancés avec Windows.\n\nEn jeu : les FPS en superposition, sans rien injecter dans le jeu, et un mode jeu qui propose de fermer les programmes de votre choix. NovaPC se met à jour tout seul. Installation pour votre compte, sans droits administrateur ; s'il manque, .NET 10 est téléchargé chez Microsoft et Windows demande votre autorisation.",
+      "category": "Outils",
+      "color": "#7b80ff",
+      "icon": "icons/novapc.png",
+      "homepage": "https://github.com/AestasDev/NovaPC-releases",
+      "github": { "repo": "AestasDev/NovaPC-releases", "asset": "NovaPC-Setup-*.exe" },
+      "download": { "type": "inno" },
+      "appId": "{3E9C5B7A-2D64-4F18-A0B3-6C81D9F2E745}",
+      "launch": "NovaPC.exe"
+    },
+    {
       "id": "fivem-pack-installer",
       "name": "FiveM Pack Installer",
       "tagline": "Installe un pack graphique dans FiveM, et le retire d'un clic.",
